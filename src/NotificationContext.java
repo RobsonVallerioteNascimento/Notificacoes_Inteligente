@@ -1,0 +1,1 @@
+public class NotificationContext { private NotificationStrategy strategy; public NotificationContext(NotificationStrategy s){this.strategy=s;} public void execute(String m){strategy.send(m);} }

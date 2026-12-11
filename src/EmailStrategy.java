@@ -1,0 +1,1 @@
+public class EmailStrategy implements NotificationStrategy { public void send(String message){ System.out.println("Enviando EMAIL: "+message); } }

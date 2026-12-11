@@ -1,0 +1,1 @@
+public class LengthValidator extends ValidationHandler { public boolean validate(String m){ if(m.length()>100){ System.out.println("Mensagem muito longa"); return false;} return next==null||next.validate(m);} }

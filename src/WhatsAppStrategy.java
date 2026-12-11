@@ -1,0 +1,1 @@
+public class WhatsAppStrategy implements NotificationStrategy { public void send(String message){ System.out.println("Enviando WHATSAPP: "+message); } }

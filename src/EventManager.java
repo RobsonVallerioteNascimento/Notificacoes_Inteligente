@@ -1,0 +1,1 @@
+import java.util.*; public class EventManager { private List<Observer> observers=new ArrayList<>(); public void subscribe(Observer o){observers.add(o);} public void notifyAllUsers(String m){ observers.forEach(o->o.update(m));}}

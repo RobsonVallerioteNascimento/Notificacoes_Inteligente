@@ -1,0 +1,1 @@
+public class SmsStrategy implements NotificationStrategy { public void send(String message){ System.out.println("Enviando SMS: "+message); } }

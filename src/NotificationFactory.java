@@ -1,0 +1,1 @@
+public class NotificationFactory { public static NotificationStrategy create(String t){ return switch(t.toUpperCase()){ case "EMAIL" -> new EmailStrategy(); case "SMS" -> new SmsStrategy(); case "WHATSAPP" -> new WhatsAppStrategy(); default -> throw new IllegalArgumentException("Tipo invalido");};}}

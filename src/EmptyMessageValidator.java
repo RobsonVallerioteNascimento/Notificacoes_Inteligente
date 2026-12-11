@@ -1,0 +1,1 @@
+public class EmptyMessageValidator extends ValidationHandler { public boolean validate(String m){ if(m==null||m.isBlank()){ System.out.println("Mensagem vazia"); return false;} return next==null||next.validate(m);} }
